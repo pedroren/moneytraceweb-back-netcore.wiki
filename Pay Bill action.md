@@ -1,0 +1,4 @@
+- Start [Main Input form](Main%20Input%20form)
+- Retrieve [Template](Template) info
+- Optional modify amount 
+- On submit, update [Bill](Bill) last paid fields and calculate next due date
