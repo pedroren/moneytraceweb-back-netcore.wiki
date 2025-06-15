@@ -1,3 +1,3 @@
 - Insert Transaction record
-- update source [Account](Account)
-- update Destination [Account](Account) if applicable 
+- Update source [Account](Account)
+- Update Destination [Account](Account) if applicable 

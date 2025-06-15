@@ -1,5 +1,5 @@
 
-[Entities](Entities.md)
-[Features](Features.md)
-[Screens](Screens.md)
-[Frameworks](Frameworks.md)
+[Entities](Entities)
+[Features](Features)
+[Screens](Screens)
+[Frameworks](Frameworks)
